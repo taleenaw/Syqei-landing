@@ -4490,3 +4490,35 @@ body:has(.quiz-dialog[open]) { overflow: hidden; }
 @media (prefers-reduced-motion: reduce) {
   .quiz-tile, .quiz-mix-bar span { transition: none; }
 }
+
+/* Syqei Studio editorial homepage, November 2026 */
+.studio-home .syq-eyebrow{font:600 .72rem/1.5 var(--display);letter-spacing:.16em;text-transform:uppercase;margin:0 0 1.5rem}
+.studio-home h1,.studio-home h2{letter-spacing:-.055em;line-height:1.07}
+.studio-home h2{font-size:clamp(2.5rem,5.4vw,5.8rem);max-width:14ch;margin:0 0 1.5rem}
+.studio-home h1 em,.studio-home h2 em{font-family:var(--serif,Georgia,serif);font-weight:400}
+.syq-hero{background:#14032a;color:#fff;overflow:hidden}
+.syq-hero-grid{min-height:clamp(620px,85vh,900px);display:grid;grid-template-columns:1.1fr .9fr;align-items:center;gap:clamp(2rem,5vw,6rem);padding-top:6rem;padding-bottom:6rem}
+.studio-home .syq-hero h1{font-size:clamp(3rem,5.5vw,6.8rem);margin:0 0 2rem;max-width:14ch;color:#fff}
+.syq-hero h1 em{color:#d5b6ff}
+.syq-hero .syq-intro{font-size:clamp(1.05rem,1.5vw,1.4rem);max-width:34rem;line-height:1.6;color:#e7dff1}
+.syq-hero-foot{font-size:.75rem;letter-spacing:.08em;text-transform:uppercase;opacity:.65;margin-top:3rem}
+.syq-hero-art{position:relative;min-height:420px;display:flex;align-items:center}
+.syq-hero-art img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:28px;box-shadow:0 25px 90px #090015}
+.syq-art-caption{position:absolute;bottom:1.5rem;left:1.5rem;padding:.6rem .85rem;background:#14032ae8;color:#fff;border-radius:100px;font-size:.7rem;letter-spacing:.1em}
+.syq-feature-grid,.syq-people-grid,.syq-work-grid,.syq-about-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(2rem,6vw,7rem);align-items:center}
+.syq-feature-grid img,.syq-people-grid img,.syq-work-grid img,.syq-about-grid img{width:100%;height:auto;aspect-ratio:5/4;object-fit:cover;border-radius:24px}
+.syq-feature-visual,.syq-people-image{margin:0}
+.syq-feature-visual figcaption,.syq-people-image figcaption{font-size:.72rem;letter-spacing:.12em;margin-top:1rem}
+.syq-people{background:#1b0b33;color:white}
+.syq-people h2,.syq-work h2,.syq-last h2{color:white}
+.syq-people p,.syq-work p{max-width:40rem}
+.syq-impact{padding-bottom:1rem}
+.syq-impact h2{max-width:17ch}
+.syq-work{background:#210d3d}
+.syq-work img{aspect-ratio:1/1}
+.syq-about img{aspect-ratio:4/5}
+.syq-last{text-align:center;background:#14032a}
+.syq-last h2{max-width:20ch;margin:0 auto 2rem}
+.syq-last .actions{justify-content:center}
+@media(max-width:800px){.syq-hero-grid,.syq-feature-grid,.syq-people-grid,.syq-work-grid,.syq-about-grid{grid-template-columns:1fr}.syq-hero-grid{padding-top:5rem;padding-bottom:4rem;min-height:unset}.syq-hero-art{min-height:unset}.syq-hero-art img{aspect-ratio:16/10}.studio-home h2{font-size:clamp(2.4rem,9vw,4rem)}.syq-work-grid img{aspect-ratio:16/10}.syq-about-grid>img{order:2;aspect-ratio:16/10}}
+@media(prefers-reduced-motion:reduce){.studio-home *{scroll-behavior:auto!important}}
