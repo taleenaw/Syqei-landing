@@ -4522,3 +4522,19 @@ body:has(.quiz-dialog[open]) { overflow: hidden; }
 .syq-last .actions{justify-content:center}
 @media(max-width:800px){.syq-hero-grid,.syq-feature-grid,.syq-people-grid,.syq-work-grid,.syq-about-grid{grid-template-columns:1fr}.syq-hero-grid{padding-top:5rem;padding-bottom:4rem;min-height:unset}.syq-hero-art{min-height:unset}.syq-hero-art img{aspect-ratio:16/10}.studio-home h2{font-size:clamp(2.4rem,9vw,4rem)}.syq-work-grid img{aspect-ratio:16/10}.syq-about-grid>img{order:2;aspect-ratio:16/10}}
 @media(prefers-reduced-motion:reduce){.studio-home *{scroll-behavior:auto!important}}
+
+/* Visual refinement: return to Syqei's established design language */
+.studio-home h1,.studio-home h2{font-family:var(--display);font-style:normal;letter-spacing:-.02em;line-height:1.12}
+.studio-home h1 em,.studio-home h2 em{font:inherit}
+.studio-home h2{font-size:clamp(1.85rem,3.3vw,3rem);max-width:23ch}
+.studio-home .syq-hero h1{font-size:clamp(2.2rem,3.65vw,3.85rem);max-width:17ch;line-height:1.13}
+.syq-hero-grid{min-height:clamp(520px,72vh,700px);grid-template-columns:minmax(0,1.08fr) minmax(0,.92fr);gap:clamp(2rem,5vw,5rem);padding-top:4rem;padding-bottom:4rem}
+.syq-hero .syq-intro{font-size:clamp(1.05rem,1.4vw,1.2rem)}
+.syq-hero-art{min-height:0;display:block;min-width:0}
+.syq-hero-art img{display:block;width:100%;height:auto;aspect-ratio:16/10;object-fit:contain;border-radius:14px;border:1px solid var(--line-dark);box-shadow:none;background:var(--ink-2)}
+.syq-art-caption{position:static;display:block;background:none;border-radius:0;padding:0;margin-top:12px;color:var(--text-light-soft);font-size:.7rem}
+.studio-home .syq-eyebrow{font-family:var(--body);font-size:.78rem;letter-spacing:.09em}
+.syq-people,.syq-work{background:var(--ink)}
+.syq-feature-grid,.syq-people-grid,.syq-work-grid,.syq-about-grid{gap:clamp(2rem,5vw,5rem)}
+.syq-feature-grid img,.syq-people-grid img,.syq-work-grid img,.syq-about-grid img{border-radius:14px}
+@media(max-width:800px){.syq-hero-grid{grid-template-columns:1fr;min-height:0;padding-top:3.5rem;padding-bottom:3.5rem}.studio-home .syq-hero h1{font-size:clamp(2.1rem,7vw,3.1rem)}.syq-hero-art img{aspect-ratio:16/10}}
