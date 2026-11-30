@@ -14,6 +14,10 @@ const pages = [
   "research",
   "trust",
   "parents",
+  "studio",
+  "explore",
+  "contact",
+  "talent",
   "404",
 ];
 

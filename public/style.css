@@ -4546,3 +4546,31 @@ body:has(.quiz-dialog[open]) { overflow: hidden; }
 .studio-home .syq-people-simple .btn{margin-top:1rem}
 .schools-strip .schools-label{width:100%;max-width:100%;margin-left:auto;margin-right:auto;text-align:center}
 .studio-home .syq-hero-art img{aspect-ratio:16/10;object-fit:contain}
+
+/* Studio, talent and contact pages (November 2026) */
+.offers:has(> .offer:nth-child(3)) { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+@media (max-width: 1000px) { .offers:has(> .offer:nth-child(3)) { grid-template-columns: 1fr; } }
+.white .fork-card h3, .fork-card h3 { color: var(--white); }
+.nav .btn[aria-current="page"], .menu-panel .btn[aria-current="page"] { color: var(--ink); opacity: 1; }
+.studio-stats { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; margin: 8px 0 32px; }
+.studio-stats > div { padding-top: 16px; border-top: 2px solid var(--ink); }
+.studio-stat { margin: 0 0 6px; font: 600 clamp(2rem, 4vw, 2.8rem)/1 var(--display); color: var(--plum) !important; }
+.studio-stats p:not(.studio-stat) { margin: 0; color: var(--text-dark-soft); }
+.studio-quote { margin: 0 0 20px; max-width: 40em; padding-left: 20px; border-left: 3px solid var(--plum); }
+.studio-quote p { margin: 0 0 8px; font: 400 clamp(1.15rem, 2vw, 1.4rem)/1.45 var(--serif); color: var(--ink) !important; }
+.studio-quote footer { font-size: 0.92rem; color: var(--text-dark-soft); }
+.studio-price { margin-top: 32px; font: 600 1.15rem/1.4 var(--display); color: var(--plum); }
+.talent-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 20px; }
+.talent-card { display: flex; flex-direction: column; border: 1.5px solid var(--ink); border-radius: 20px; overflow: hidden; background: var(--white); color: var(--ink); text-decoration: none; }
+.talent-card img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; object-position: 72% 30%; }
+.talent-card-body { padding: 20px 22px 22px; }
+.talent-card h3 { margin: 0 0 8px; color: var(--ink); }
+.talent-card p { margin: 0 0 12px; color: var(--text-dark-soft); }
+.talent-card .talent-for { margin: 0; font-size: 0.92rem; font-weight: 600; color: var(--plum); }
+.talent-card--open { justify-content: flex-end; min-height: 320px; border-style: dashed; background: rgba(255, 255, 255, 0.4); transition: background 0.2s ease; }
+.talent-card--open:hover { background: var(--white); }
+@media (max-width: 700px) { .studio-stats { grid-template-columns: 1fr; } }
+.white .loop-shots figcaption { color: var(--text-dark-soft) !important; }
+.white .loop-shots figcaption span { color: var(--plum) !important; }
+.form--light textarea { background: var(--white); color: var(--ink); border-color: var(--line-light); }
+.form--light textarea::placeholder { color: var(--text-dark-soft); }
