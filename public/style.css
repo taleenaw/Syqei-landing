@@ -4538,3 +4538,11 @@ body:has(.quiz-dialog[open]) { overflow: hidden; }
 .syq-feature-grid,.syq-people-grid,.syq-work-grid,.syq-about-grid{gap:clamp(2rem,5vw,5rem)}
 .syq-feature-grid img,.syq-people-grid img,.syq-work-grid img,.syq-about-grid img{border-radius:14px}
 @media(max-width:800px){.syq-hero-grid{grid-template-columns:1fr;min-height:0;padding-top:3.5rem;padding-bottom:3.5rem}.studio-home .syq-hero h1{font-size:clamp(2.1rem,7vw,3.1rem)}.syq-hero-art img{aspect-ratio:16/10}}
+
+/* Homepage cleanup: one project showcase, one founder photo, centred school heading */
+.studio-home .syq-people-simple{max-width:900px;text-align:center}
+.studio-home .syq-people-simple h2{max-width:22ch;margin-left:auto;margin-right:auto}
+.studio-home .syq-people-simple p{max-width:42rem;margin-left:auto;margin-right:auto}
+.studio-home .syq-people-simple .btn{margin-top:1rem}
+.schools-strip .schools-label{width:100%;max-width:100%;margin-left:auto;margin-right:auto;text-align:center}
+.studio-home .syq-hero-art img{aspect-ratio:16/10;object-fit:contain}
